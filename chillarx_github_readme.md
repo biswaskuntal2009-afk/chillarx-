@@ -33,7 +33,6 @@ Students often lose track of where their pocket money goes due to frequent small
 
 | Home & 3D Coin Vault | Analytics & Charts | Coach Studio |
 | :---: | :---: | :---: |
-| ![Home Screen](screenshot-home.png) | ![Stats Screen](screenshot-stats.png) | ![Coach Studio](screenshot-coach.png) |
 
 ## Tech Stack & Tools Used
 
